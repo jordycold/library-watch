@@ -1,0 +1,36 @@
+{
+  "packages": [
+    {
+      "id": "caveman",
+      "display_name": "Caveman",
+      "source_type": "github_release",
+      "source": "JuliusBrussee/caveman",
+      "local_check": {"command": "caveman --version"},
+      "update_command": null
+    },
+    {
+      "id": "ponytail",
+      "display_name": "Ponytail",
+      "source_type": "github_release",
+      "source": "DietrichGebert/ponytail",
+      "local_check": {"command": "ponytail --version"},
+      "update_command": null
+    },
+    {
+      "id": "rtk",
+      "display_name": "RTK",
+      "source_type": "github_release",
+      "source": "rtk-ai/rtk",
+      "local_check": {"command": "rtk --version"},
+      "update_command": "rtk upgrade"
+    },
+    {
+      "id": "hermes",
+      "display_name": "Hermes",
+      "source_type": "github_release",
+      "source": "NousResearch/hermes-agent",
+      "local_check": {"command": "hermes --version"},
+      "update_command": null
+    }
+  ]
+}
